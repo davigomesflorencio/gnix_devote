@@ -16,7 +16,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "164C83A32F37A3D60003D600"
+               BlueprintIdentifier = "164C83C32F37A5730003D600"
                BuildableName = "GnixDevoteWidgetExtension.appex"
                BlueprintName = "GnixDevoteWidgetExtension"
                ReferencedContainer = "container:gnix_devote.xcodeproj">
@@ -62,7 +62,7 @@
          BundleIdentifier = "com.apple.springboard">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "164C83A32F37A3D60003D600"
+            BlueprintIdentifier = "164C83C32F37A5730003D600"
             BuildableName = "GnixDevoteWidgetExtension.appex"
             BlueprintName = "GnixDevoteWidgetExtension"
             ReferencedContainer = "container:gnix_devote.xcodeproj">

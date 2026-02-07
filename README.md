@@ -1,3 +1,8 @@
+<div>
+<img src="./screenshots/0.jpeg" alt="drawing" style="width:auto;"/>
+
+</div>
+
 # Devote - Task Management App
 
 Devote is a modern, sleek task management application built with SwiftUI and Core Data. It features a vibrant design, smooth animations, and persistent storage to help users stay organized.
@@ -10,6 +15,12 @@ Devote is a modern, sleek task management application built with SwiftUI and Cor
 - **Dynamic UI**: Beautiful gradients, blurs, and rounded designs.
 - **Interactive Elements**: Haptic feedback and sound effects for a premium user experience.
 - **Widgets**: Stay updated with your tasks directly from your home screen (WidgetKit).
+
+## 📸 Screenshots
+
+|            List Task            |        Detail Task        |           Add Task            |            WidgteKit            |
+| :------------------------------: | :------------------------: | :--------------------------: | :----------------------------: |
+| ![Onboarding](screenshots/1.png) | ![List](screenshots/2.png) | ![Detail](screenshots/3.png) | ![Settings](screenshots/4.png) |
 
 ## 🛠 Technology Stack
 
