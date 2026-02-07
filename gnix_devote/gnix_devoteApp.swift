@@ -6,12 +6,20 @@
 //
 
 import SwiftUI
+internal import CoreData
 
 @main
 struct gnix_devoteApp: App {
-    var body: some Scene {
-        WindowGroup {
-            ContentView()
-        }
+  
+  let persitenceController = PersistenceController.shared
+  
+  @AppStorage("isDarkMode") var isDarkMode : Bool = false
+  
+  var body: some Scene {
+    WindowGroup {
+      ContentView()
+        .environment(\.managedObjectContext, persitenceController.container.viewContext)
+        .preferredColorScheme(isDarkMode ? .dark : .light)
     }
+  }
 }

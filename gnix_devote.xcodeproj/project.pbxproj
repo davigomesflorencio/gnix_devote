@@ -6,14 +6,76 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		164C83C52F37A5730003D600 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 164C83A62F37A3D60003D600 /* WidgetKit.framework */; };
+		164C83C62F37A5730003D600 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 164C83A82F37A3D60003D600 /* SwiftUI.framework */; };
+		164C83D12F37A5740003D600 /* GnixDevoteWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 164C83C42F37A5730003D600 /* GnixDevoteWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		164C83CF2F37A5740003D600 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 164C83642F367C7E0003D600 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 164C83C32F37A5730003D600;
+			remoteInfo = GnixDevoteWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		164C83BF2F37A3D80003D600 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				164C83D12F37A5740003D600 /* GnixDevoteWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		164C836C2F367C7E0003D600 /* gnix_devote.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = gnix_devote.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		164C83A62F37A3D60003D600 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		164C83A82F37A3D60003D600 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		164C83C42F37A5730003D600 /* GnixDevoteWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = GnixDevoteWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		164C83D22F37A5740003D600 /* Exceptions for "GnixDevoteWidget" folder in "GnixDevoteWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 164C83C32F37A5730003D600 /* GnixDevoteWidgetExtension */;
+		};
+		164C83D72F37A9990003D600 /* Exceptions for "gnix_devote" folder in "GnixDevoteWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Assets.xcassets,
+				Utility/Constant.swift,
+			);
+			target = 164C83C32F37A5730003D600 /* GnixDevoteWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		164C836E2F367C7E0003D600 /* gnix_devote */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				164C83D72F37A9990003D600 /* Exceptions for "gnix_devote" folder in "GnixDevoteWidgetExtension" target */,
+			);
 			path = gnix_devote;
+			sourceTree = "<group>";
+		};
+		164C83C72F37A5730003D600 /* GnixDevoteWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				164C83D22F37A5740003D600 /* Exceptions for "GnixDevoteWidget" folder in "GnixDevoteWidgetExtension" target */,
+			);
+			path = GnixDevoteWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,6 +88,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		164C83C12F37A5730003D600 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				164C83C62F37A5730003D600 /* SwiftUI.framework in Frameworks */,
+				164C83C52F37A5730003D600 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -33,6 +104,8 @@
 			isa = PBXGroup;
 			children = (
 				164C836E2F367C7E0003D600 /* gnix_devote */,
+				164C83C72F37A5730003D600 /* GnixDevoteWidget */,
+				164C83A52F37A3D60003D600 /* Frameworks */,
 				164C836D2F367C7E0003D600 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +114,18 @@
 			isa = PBXGroup;
 			children = (
 				164C836C2F367C7E0003D600 /* gnix_devote.app */,
+				164C83C42F37A5730003D600 /* GnixDevoteWidgetExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		164C83A52F37A3D60003D600 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				164C83A62F37A3D60003D600 /* WidgetKit.framework */,
+				164C83A82F37A3D60003D600 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,10 +138,12 @@
 				164C83682F367C7E0003D600 /* Sources */,
 				164C83692F367C7E0003D600 /* Frameworks */,
 				164C836A2F367C7E0003D600 /* Resources */,
+				164C83BF2F37A3D80003D600 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				164C83D02F37A5740003D600 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				164C836E2F367C7E0003D600 /* gnix_devote */,
@@ -69,6 +154,28 @@
 			productName = gnix_devote;
 			productReference = 164C836C2F367C7E0003D600 /* gnix_devote.app */;
 			productType = "com.apple.product-type.application";
+		};
+		164C83C32F37A5730003D600 /* GnixDevoteWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 164C83D32F37A5740003D600 /* Build configuration list for PBXNativeTarget "GnixDevoteWidgetExtension" */;
+			buildPhases = (
+				164C83C02F37A5730003D600 /* Sources */,
+				164C83C12F37A5730003D600 /* Frameworks */,
+				164C83C22F37A5730003D600 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				164C83C72F37A5730003D600 /* GnixDevoteWidget */,
+			);
+			name = GnixDevoteWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = GnixDevoteWidgetExtension;
+			productReference = 164C83C42F37A5730003D600 /* GnixDevoteWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +188,9 @@
 				LastUpgradeCheck = 2620;
 				TargetAttributes = {
 					164C836B2F367C7E0003D600 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					164C83C32F37A5730003D600 = {
 						CreatedOnToolsVersion = 26.2;
 					};
 				};
@@ -100,12 +210,20 @@
 			projectRoot = "";
 			targets = (
 				164C836B2F367C7E0003D600 /* gnix_devote */,
+				164C83C32F37A5730003D600 /* GnixDevoteWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		164C836A2F367C7E0003D600 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		164C83C22F37A5730003D600 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +240,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		164C83C02F37A5730003D600 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		164C83D02F37A5740003D600 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 164C83C32F37A5730003D600 /* GnixDevoteWidgetExtension */;
+			targetProxy = 164C83CF2F37A5740003D600 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		164C83752F367C7F0003D600 /* Debug */ = {
@@ -256,11 +389,14 @@
 				DEVELOPMENT_TEAM = 64PB76X7DX;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "gnix-devote-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Gnix Devote";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = light;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -288,11 +424,14 @@
 				DEVELOPMENT_TEAM = 64PB76X7DX;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "gnix-devote-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Gnix Devote";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = light;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -303,6 +442,66 @@
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		164C83D42F37A5740003D600 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 64PB76X7DX;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GnixDevoteWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = GnixDevoteWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.davi.dev.gnix-devote.GnixDevoteWidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		164C83D52F37A5740003D600 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 64PB76X7DX;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GnixDevoteWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = GnixDevoteWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.davi.dev.gnix-devote.GnixDevoteWidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -327,6 +526,15 @@
 			buildConfigurations = (
 				164C83782F367C7F0003D600 /* Debug */,
 				164C83792F367C7F0003D600 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		164C83D32F37A5740003D600 /* Build configuration list for PBXNativeTarget "GnixDevoteWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				164C83D42F37A5740003D600 /* Debug */,
+				164C83D52F37A5740003D600 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

@@ -5,6 +5,9 @@
 //
 
 import SwiftUI
+#if canImport(UIKit)
+import UIKit
+#endif
 
 struct CheckboxStyle: ToggleStyle {
   func makeBody(configuration: Configuration) -> some View {
@@ -14,7 +17,9 @@ struct CheckboxStyle: ToggleStyle {
         .font(.system(size: 30, weight: .semibold, design: .rounded))
         .onTapGesture {
           configuration.isOn.toggle()
-          feedback.notificationOccurred(.success)
+#if canImport(UIKit)
+          UINotificationFeedbackGenerator().notificationOccurred(.success)
+#endif
           
           if configuration.isOn {
             playSound(sound: "sound-rise", type: "mp3")
@@ -30,9 +35,16 @@ struct CheckboxStyle: ToggleStyle {
 
 struct CheckboxStyle_Previews: PreviewProvider {
   static var previews: some View {
-    Toggle("Placeholder label", isOn: .constant(false))
-      .toggleStyle(CheckboxStyle())
-      .padding()
-      .previewLayout(.sizeThatFits)
+    VStack{
+      Toggle("Placeholder label", isOn: .constant(false))
+        .toggleStyle(CheckboxStyle())
+        .padding()
+        .previewLayout(.sizeThatFits)
+      
+      Toggle("Placeholder label", isOn: .constant(true))
+        .toggleStyle(CheckboxStyle())
+        .padding()
+        .previewLayout(.sizeThatFits)
+    }
   }
 }

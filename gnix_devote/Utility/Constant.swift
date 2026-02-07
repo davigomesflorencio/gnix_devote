@@ -7,12 +7,16 @@
 
 import SwiftUI
 
-struct Constant: View {
-    var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
-    }
+
+let formatter :DateFormatter = {
+  let formatter = DateFormatter()
+  formatter.dateStyle = .short
+  formatter.timeStyle = .medium
+  return formatter
+}()
+
+var backgroundGradient: LinearGradient {
+  return LinearGradient(gradient: Gradient(colors : [Color.blue, Color.pink]), startPoint: .topLeading, endPoint: .bottomTrailing)
 }
 
-#Preview {
-    Constant()
-}
+let feedback = UIImpactFeedbackGenerator(style: .medium)
